@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HomeActivity"
+    android:background="@color/white"
+    android:elevation="@dimen/dp_10"
+    >
+        <LinearLayout
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                        android:text="@string/app_name"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/sp_30"
+                    android:textAlignment="center"
+                    android:textColor="@color/black"
+                    />
+
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_below="@+id/toolbar"
+            android:id="@+id/noteList_recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+        <TextView
+            android:id="@+id/tools"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Notes now!"
+            android:layout_centerInParent="true"
+            android:textSize="@dimen/sp_20"
+            android:textColor="@color/light_grey_text"
+            />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/addNoteBtn"
+            android:layout_width="@dimen/dp_70"
+            android:layout_height="@dimen/dp_70"
+            android:background="@drawable/add_icon"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginBottom="@dimen/dp_25"
+            android:layout_marginEnd="@dimen/dp_25"
+            android:elevation="@dimen/dp_10"/>
+
+</RelativeLayout>
