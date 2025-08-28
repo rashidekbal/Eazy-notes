@@ -6,5 +6,13 @@
     <color name="DarkGreyText">#3B3838</color>
     <color name="AllWhite">#FFFF</color>
     <color name="allBlack">#000000</color>
+    <color name="set1">#AE75DA</color>
+    <color name="set2">#FFE100</color>
+    <color name="set3">#7ADAA5</color>
+    <color name="set4">#154D71</color>
+    <color name="set5">#E5BEB5</color>
+    <color name="set6">#022E57</color>
+    <color name="set7">#CA8787</color>
+
 
 </resources>

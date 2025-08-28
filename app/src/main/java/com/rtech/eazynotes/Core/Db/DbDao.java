@@ -1,6 +1,7 @@
 package com.rtech.eazynotes.Core.Db;
 
 import androidx.room.Dao;
+import androidx.room.Delete;
 import androidx.room.Insert;
 import androidx.room.Query;
 import androidx.room.Update;
@@ -20,6 +21,7 @@ public interface DbDao {
     void deleteNote(int id);
     @Query("select * from NOTES where id=:id")
     Schema getNote(int id);
+
 
 
 }

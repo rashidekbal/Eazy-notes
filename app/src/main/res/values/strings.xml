@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">Eazy Notes</string>
+    <string name="content_placeholder">Write here..</string>
+    <string name="title">Title</string>
 </resources>
